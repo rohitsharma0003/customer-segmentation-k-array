@@ -221,3 +221,4 @@ The app includes:
 
 ## Author
 SkillCraft Technology ML Task Project
+"# customer-segmentation-k-array" 
