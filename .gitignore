@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# Models / artifacts
+models/
+*.pkl
+
+# Streamlit
+.streamlit/
+secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
